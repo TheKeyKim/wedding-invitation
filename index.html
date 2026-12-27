@@ -1213,32 +1213,72 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
   .llb .llb__hint { text-shadow: 0 1px 3px #211a15; }
 </style>
 <style id="invitation-type-size">
-  :root { --fs: 1.15; }
+  :root { --fs: 1.55; }
   .env__head > div {
-    width: min(310px, 86%);
-    margin-bottom: min(50%, max(12px, 48.5svh - 148px));
+    width: min(366px, 92%); gap: 14px;
+    margin-bottom: min(39%, max(10px, 48.5svh - 168px));
   }
-  @media (max-height: 510px) {
-    .env__ttl { top: 10%; }
-    .env__head > div { gap: 10px; }
-  }
-  @media (max-height: 375px) {
-    .env__ttl { top: 5%; }
-    .env__head > div { gap: 4px; }
-  }
-  .env__row { gap: clamp(10px, 3.6vw, 16px); }
-  .env__tap, .nm__k, .cal__dow { font-size: 11.5px; }
-  .env__ttl { font-size: 50px; }
-  .cal { --cd-num: 25px; }
-  .cal__c i, .tt.gtitle { font-size: 14px; }
-  .gre { padding-inline: clamp(18px, 5.5vw, 26px); }
-  .gre__msg { text-wrap: balance; line-height: 1.75; }
-  .end__ty { font-size: 38px; }
+  .env__row { gap: 10px; align-items:center; }
+  .env__row b { font: 16px var(--ko); letter-spacing: .02em; flex: 0 0 36px; }
+  .env__row span { font-size: 22px; letter-spacing: 0; }
+  .env__and { font-size: 17px; }
+  .env__tap { font: 700 19px/1.35 var(--ko); margin-top: -84px; letter-spacing: .05em; }
+  .env__ttl { font-size: 52px; top: 22%; }
+  .nm__k { font-size: 13px; }
+  .hero { padding-inline: 16px; }
+  .hero__d, .cal__when b { font-size: 23px; line-height: 1.5; letter-spacing: 0; }
+  .hero__v { font-size: 21px; line-height: 1.45; margin-top: 12px; }
+  .hero__ph { width: min(320px, 83vw, max(126px, (100dvh - 366px) * .6667)); }
+  .cal { --cd-num: 30px; padding-inline: 16px; }
+  .cal__g { max-width: 376px; }
+  .cal__dow { font-size: 14px; letter-spacing: 0; }
+  .cal__c { height: 40px; }
+  .cal__c i { width: 37px; height: 37px; font-size: 20px; }
+  .cal__ko { font-size: 19px; letter-spacing: 0; text-wrap:balance; line-height:1.6; }
+  .lb { font-size: 16px; letter-spacing:.28em; }
+  .tt, .lilt-loc .lc__nm { font-size: 25px; }
+  .gre { padding-inline: clamp(16px, 5vw, 24px); }
+  .tt.gtitle { font-size: 21px; }
+  .gre__msg { font-size: clamp(20px, 5.7vw, 22px); text-wrap: balance; line-height: 1.75; }
+  .gre__par { font-size: clamp(18px, 5vw, 21px); row-gap: 16px; }
+  .gre__par .lilt-rel, .gre__par .lilt-of { font-size: .9em; }
+  .lc__ad, .lc__hall, .lilt-st__bd p, .end__cap { font-size: 20px; }
+  .lc__ad { min-height: 48px; }
+  .lc__links a, .lc__links button { font-size: 18px; height: 50px; padding-inline: 10px; }
+  .lc__mic { width: 18px; height: 18px; }
+  .lilt-st__en, .lilt-st__n { font-size: 15px; }
+  .lilt-st__bd b { font-size: 23px; }
+  .sec-row { display: grid; grid-template-columns:1fr auto; gap: 8px; align-items:center; }
+  .sec-row__role { font-size: 19px; letter-spacing: 0; }
+  .sec-row__no { font-size: 21px; line-height:1.55; letter-spacing:0; }
+  .sec-row__no span { display:block !important; }
+  .sec-row__cp { min-width: 62px; min-height: 50px; border:1px solid var(--mut); border-radius: 8px; }
+  .sec-row__cp span { font: 700 18px var(--ko); letter-spacing: 0; border:0; }
+  .share .ul, #galMore { font-size: 19px; min-height: 48px; letter-spacing:.02em; }
+  .share { gap: 6px 18px; }
+  .end__ty { font-size: 42px; }
+  .toast { width: max-content; max-width: 92vw; text-align: center; word-break: keep-all; }
+  .lilt-mapsel .lilt-mapsel__card { width: min(94vw, 360px); padding-inline: 10px; }
+  .lilt-mapsel .lilt-mapsel__b { width: auto; flex: 1; }
+  .lilt-mapsel .lilt-mapsel__nm { font-size: 16px; }
+
   @media (max-width: 359px) {
-    .env__row b { letter-spacing: .18em; }
-    .hero, .cal { padding-inline: 16px; }
-    .hero__d, .cal__when b { letter-spacing: 0; }
-    .gre__par { font-size: 14.5px; }
+    .env__row span { font-size: 20px; }
+    .lc__links a, .lc__links button { padding-inline: 5px; gap: 4px; font-size: 17px; }
+    .cal__dow { font-size: 13px; }
+    .gre__par { font-size: 17px; }
+    .sec-row { grid-template-columns: minmax(0,1fr); }
+    .sec-row__cp { width:100%; }
+    .sec-row__no { line-height: 1.45; }
+  }
+  @media (max-height: 560px) {
+    .env__ttl { top: 8%; }
+    .env__head > div { gap: 6px; }
+  }
+  @media (max-height: 390px) {
+    .env__ttl { top: 3%; font-size: 37px; }
+    .env__head > div { gap: 3px; }
+    .env__row span { font-size: 19px; }
   }
 </style>
 </head>
@@ -1303,15 +1343,15 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
         <div class="env__head">
           <div>
             <div class="env__row">
-              <b>DATE.</b>
+              <b>일시</b>
               
               <span class="env__when">
-                2027. 03. 20 토요일 11:30 AM
+                2027. 3. 20 (토) 오전 11:30
                 
               </span>
             </div>
             <div class="env__row">
-              <b>FROM.</b>
+              <b>이름</b>
               
               <span>김근휘<i class="env__and">그리고</i>곽혜랑</span>
             </div>
@@ -1337,7 +1377,7 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
           
           
             
-            <div class="env__tap">TAP !</div>
+            <div class="env__tap">눌러서 열기</div>
           
           <img src="./assets/source/06/seal.png?v=1798159546" alt="" draggable="false"/>
         </div>
@@ -1376,10 +1416,10 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
     
 
     
-      <div class="hero__d">2027년 3월 20일 토요일 오전 11시 30분</div>
+      <div class="hero__d">2027년 3월 20일 토요일<br>오전 11시 30분</div>
     
     
-      <div class="hero__v">롯데호텔 부산 3층 크리스탈 볼룸홀</div>
+      <div class="hero__v">롯데호텔 부산<br>3층 크리스탈 볼룸홀</div>
     
   </section>
 
@@ -1401,11 +1441,12 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
 너도 그렇다“
 -나태주 &lt;풀꽃&gt;
 
-싱그러운 봄, 바쁘신 와중에 축하를 위하여
-귀한 시간 내주시어 감사한 마음을 전달드립니다.
+싱그러운 봄, 바쁘신 와중에
+축하를 위하여 귀한 시간 내주시어
+감사한 마음을 전달드립니다.
 
-
-보내주신 따뜻한 마음만큼 행복하게 잘 살겠습니다.</p>
+보내주신 따뜻한 마음만큼
+행복하게 잘 살겠습니다.</p>
         
         
           <div class="gre__par gre__par--line" data-anim >
@@ -1600,7 +1641,7 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
       
       
         <div class="cal__when" data-anim><b>
-          2027년 3월 20일 토요일 오전 11시 30분
+          2027년 3월 20일 토요일<br>오전 11시 30분
         </b></div>
       
 
@@ -2066,7 +2107,7 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
             </div>
             <button type="button" class="sec-row__cp" aria-label="계좌번호 복사"
                     data-copy="096-02-018303-6"
-                    data-copy-msg="김영석 님 계좌번호를 복사했습니다"><span class="">COPY</span></button>
+                    data-copy-msg="김영석 님 계좌번호를 복사했습니다"><span class="">복사</span></button>
             
           </div>
         
@@ -2077,7 +2118,7 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
             </div>
             <button type="button" class="sec-row__cp" aria-label="계좌번호 복사"
                     data-copy="020-02-035807-2"
-                    data-copy-msg="강영애 님 계좌번호를 복사했습니다"><span class="">COPY</span></button>
+                    data-copy-msg="강영애 님 계좌번호를 복사했습니다"><span class="">복사</span></button>
             
           </div>
         
@@ -2138,7 +2179,7 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
     
     <div class="share">
       <button type="button" class="ul" id="shareBtn">청첩장 공유</button>
-      <button type="button" class="ul" data-copy-url>URL 복사</button>
+      <button type="button" class="ul" data-copy-url>링크 복사</button>
     </div>
 
     <div class="lilt-sign">
