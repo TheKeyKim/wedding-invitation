@@ -1212,6 +1212,35 @@ body [data-sec="info"] mark, body [data-sec="rsvp"] mark, body .rc mark, body ma
   .ldo .ldo__snapsub, .ldo .ldo__enter { color: var(--ink3); }
   .llb .llb__hint { text-shadow: 0 1px 3px #211a15; }
 </style>
+<style id="invitation-type-size">
+  :root { --fs: 1.15; }
+  .env__head > div {
+    width: min(310px, 86%);
+    margin-bottom: min(50%, max(12px, 48.5svh - 148px));
+  }
+  @media (max-height: 510px) {
+    .env__ttl { top: 10%; }
+    .env__head > div { gap: 10px; }
+  }
+  @media (max-height: 375px) {
+    .env__ttl { top: 5%; }
+    .env__head > div { gap: 4px; }
+  }
+  .env__row { gap: clamp(10px, 3.6vw, 16px); }
+  .env__tap, .nm__k, .cal__dow { font-size: 11.5px; }
+  .env__ttl { font-size: 50px; }
+  .cal { --cd-num: 25px; }
+  .cal__c i, .tt.gtitle { font-size: 14px; }
+  .gre { padding-inline: clamp(18px, 5.5vw, 26px); }
+  .gre__msg { text-wrap: balance; line-height: 1.75; }
+  .end__ty { font-size: 38px; }
+  @media (max-width: 359px) {
+    .env__row b { letter-spacing: .18em; }
+    .hero, .cal { padding-inline: 16px; }
+    .hero__d, .cal__when b { letter-spacing: 0; }
+    .gre__par { font-size: 14.5px; }
+  }
+</style>
 </head>
 <body class="kfont-batang">
 <div class="page">
